@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Listrik Indonesia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Dashboard Produksi Listrik Indonesia</h1>
+    <p>Tren, bauran sumber energi, dan perbandingan dengan negara Asia Tenggara (data sampai 2024)</p>
+  </header>
+
+  <main>
+    <section class="kpi" id="kpi" aria-label="Ringkasan"></section>
+
+    <section class="card wide">
+      <h2>Tren Produksi Listrik Indonesia, 2000–2024</h2>
+      <p>Total produksi dibandingkan produksi dari batu bara (TWh)</p>
+      <div class="chart"><canvas id="lineChart" role="img" aria-label="Line chart produksi listrik total dan batu bara Indonesia"></canvas></div>
+    </section>
+
+    <section class="card">
+      <h2>Bauran Sumber Listrik Indonesia, 2024</h2>
+      <p>Persentase dari total produksi listrik</p>
+      <div class="chart"><canvas id="pieChart" role="img" aria-label="Pie chart bauran sumber listrik Indonesia 2024"></canvas></div>
+    </section>
+
+    <section class="card">
+      <h2>Produksi Listrik Negara Asia Tenggara, 2024</h2>
+      <p>Indonesia diberi warna biru (TWh)</p>
+      <div class="chart"><canvas id="barChart" role="img" aria-label="Bar chart produksi listrik 10 negara Asia Tenggara"></canvas></div>
+    </section>
+  </main>
+
+  <footer>
+    Sumber: <a href="https://github.com/owid/energy-data">Our World in Data – Energy Data</a>.
+    1 TWh = 1 miliar kWh.
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

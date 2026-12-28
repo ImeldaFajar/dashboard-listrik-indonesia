@@ -1,0 +1,21 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #f4f4f1; color: #1a1a19; line-height: 1.5; }
+header, main, footer { max-width: 1100px; margin: 0 auto; padding: 16px; }
+header { padding-top: 28px; }
+h1 { font-size: clamp(1.4rem, 4vw, 2rem); line-height: 1.25; }
+h2 { font-size: 1.05rem; line-height: 1.35; }
+header p, .card p, .kpi span, footer { color: #5c5b57; font-size: .9rem; }
+main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.wide, .kpi { grid-column: 1 / -1; }
+.kpi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.kpi div, .card { background: #fcfcfb; border: 1px solid #e4e3df; border-radius: 10px; padding: 16px; min-width: 0; }
+.kpi strong { display: block; font-size: 1.7rem; }
+.chart { position: relative; height: 360px; margin-top: 12px; }
+a { color: #1c5cab; }
+
+/* Tablet dan smartphone */
+@media (max-width: 760px) {
+  main, .kpi { grid-template-columns: minmax(0, 1fr); }
+  .chart { height: 320px; }
+  .card:has(#pieChart) .chart { height: 440px; }
+}
